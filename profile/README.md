@@ -83,6 +83,7 @@ ZGIT致力于打造公开、公正、合法合规的行业环境，我们对于�
 
 [举报地址 www.zyghit.cn/report](https://www.zyghit.cn/report/)
 
+Copyright © 2025 ZGIT Network.All rights reserved.
 
 <!--
 
