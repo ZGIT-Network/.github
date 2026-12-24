@@ -30,27 +30,27 @@ From our roots in internet communities and software development, we have expande
 
 ## 我们的价值观 / Values
 
-#### 诚责务创 · IRPI
+### 诚责务创 · IRPI
 
-### 诚信 · Integrity
+#### 诚信 · Integrity
 
 我们坚持诚实守信、遵守道德，做值得信赖的企业。
 
 We act with honesty and integrity, earning trust through reliability and ethical conduct.
 
-### 责任 · Responsibility
+#### 责任 · Responsibility
 
 我们对自己的决策、行动和成果负责。
 
 We take responsibility for our decisions, actions, and outcomes.
 
-### 务实 · Pragmatism
+#### 务实 · Pragmatism
 
 我们坚持脚踏实地，认真对待每一件事。
 
 We stay grounded and approach every task with dedication and care.
 
-### 创新 · Innovation
+#### 创新 · Innovation
 
 我们坚持创造性思考，以创新的眼光看待事物，勇于探索与突破。
 
@@ -95,7 +95,7 @@ We embrace creative thinking, explore new perspectives, and challenge existing b
 
 ## 联系我们 / Contact Us
 
-contact@zyghit.cn
+公共联络邮箱：contact@zyghit.cn
 
 ### 商务合作 / Partnership
 
@@ -105,13 +105,13 @@ contact@zyghit.cn
 
 我们欢迎热爱技术、富有创造力的伙伴加入 ZGIT。
 
-人力资源邮箱：human-resource@zyghit.cn
+人力资源部邮箱：human-resource@zyghit.cn
 
 ### 廉正举报 / Compliance & Integrity
 
 ZGIT 致力于营造公开、公正、合法合规的企业环境，对腐败、违法及违规行为坚持零容忍。
 
-[举报渠道 / Report Misconduct](https://www.zyghit.cn/report/)
+若您发现有成员存在相关问题，请使用 [举报渠道 / Report Misconduct](https://www.zyghit.cn/report/)
 
 ***
 
