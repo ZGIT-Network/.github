@@ -120,3 +120,6 @@ ZGIT 致力于营造公开、公正、合法合规的企业环境，对腐败、
 *For our dreams, and for you.*
 
 Copyright © 2016–2026 ZGIT Network. All rights reserved.
+
+<img width="3000" height="600" alt="image" src="https://github.com/user-attachments/assets/a27763b7-7bd6-4d80-8aa5-b6cd341c73f4" />
+
